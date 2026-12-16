@@ -9,6 +9,14 @@ Hackbridge × neXus AI Hackathon 2027
 团队：模拟法医  
 项目状态：v0.7 反向、消融与延迟分叉验证已完成；保留反向无动作改变等负结果，诊断工作台已完成
 
+## 道路安全演示 · Merge safety demo
+
+[下载单文件演示](https://github.com/qhhhhh-art/simulated-forensics/raw/refs/heads/main/road-safety/outputs/Mojian.html) · [中文操作指南与测试方法](road-safety/README.md) · [English walkthrough](road-safety/README.md#english-walkthrough)
+
+用浏览器打开下载的 HTML，进入「回归验收」查看 M2050 和 M2072。预设候选版本在 225 段历史轨迹上的误报从 14 次降至 9 次，同时新增两次漏报。点击案例可定位首次判断分歧，检验改变单项权重能否恢复预警。这里的漏报按近距代理标签计算。
+
+道路演示使用独立的可解释评分模型。下方 highway-env 章节的神经网络干预实验单独运行，两个实验的指标分别报告。
+
 ## 一句话介绍
 
 模鉴是一款“AI 更新事故鉴定软件”：当新模型在旧模型原本能够安全处理的情况下作出危险决策时，模鉴不仅发现性能退化，还进一步诊断更新改变了模型内部的什么判断，并通过定向干预和对照实验验证解释，为拦截、回滚和修复提供证据。
