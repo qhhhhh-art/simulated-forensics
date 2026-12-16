@@ -44,6 +44,34 @@ def make_environment():
     return gym.make(ENV_ID, render_mode=None, config=environment_config())
 
 
+def perturb_initial_state(
+    env,
+    *,
+    seed: int,
+    position_std_m: float,
+    speed_std_mps: float,
+) -> list[dict[str, Any]]:
+    """Apply small, deterministic longitudinal position and speed perturbations."""
+    if position_std_m < 0 or speed_std_mps < 0:
+        raise ValueError("Perturbation standard deviations must be non-negative")
+    rng = np.random.default_rng(seed)
+    records = []
+    for index, vehicle in enumerate(env.unwrapped.road.vehicles):
+        delta_x = float(rng.normal(0.0, position_std_m))
+        delta_speed = float(rng.normal(0.0, speed_std_mps))
+        vehicle.position[0] += delta_x
+        vehicle.speed = float(np.clip(vehicle.speed + delta_speed, 0.0, 40.0))
+        records.append(
+            {
+                "road_vehicle_index": index,
+                "is_ego": vehicle is env.unwrapped.vehicle,
+                "delta_x_m": delta_x,
+                "delta_speed_mps": delta_speed,
+            }
+        )
+    return records
+
+
 def flatten_observation(observation: np.ndarray) -> np.ndarray:
     """Scale raw kinematic values while preserving a fixed 6x5 layout."""
     array = np.asarray(observation, dtype=np.float64)
@@ -181,12 +209,22 @@ def rollout_policy(
     max_steps: int = 60,
     source_model: TinyMLP | None = None,
     intervention: dict[str, Any] | None = None,
+    initial_perturbation: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Run one deterministic episode, optionally patching h2 at one step."""
     env = make_environment()
     trajectory: list[dict[str, Any]] = []
+    perturbation_record = None
     try:
         observation, _ = env.reset(seed=int(seed))
+        if initial_perturbation is not None:
+            perturbation_record = perturb_initial_state(
+                env,
+                seed=int(initial_perturbation["seed"]),
+                position_std_m=float(initial_perturbation["position_std_m"]),
+                speed_std_mps=float(initial_perturbation["speed_std_mps"]),
+            )
+            observation = env.unwrapped.observation_type.observe()
         done = False
         steps = 0
         while not done and steps < max_steps:
@@ -233,6 +271,11 @@ def rollout_policy(
                 "step": int(intervention["step"]),
                 "units": list(intervention["units"]),
                 "scope": "single h2 patch, then unmodified new-policy rollout",
+            }
+        if initial_perturbation is not None:
+            result["initial_perturbation"] = {
+                "config": dict(initial_perturbation),
+                "vehicle_deltas": perturbation_record,
             }
         return result
     finally:

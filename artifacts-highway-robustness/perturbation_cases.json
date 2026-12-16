@@ -1,0 +1,4423 @@
+[
+  {
+    "original_seed": 200,
+    "original_fixed_units": [
+      1,
+      20,
+      21,
+      15
+    ],
+    "metrics": {
+      "replicate_count": 6,
+      "target_regression_retained_count": 5,
+      "target_regression_retention_rate": 0.8333333333333334,
+      "targeted_rescue_among_retained_count": 5,
+      "targeted_rescue_among_retained_rate": 1.0
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "perturbation": {
+          "seed": 6707,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 1.3608548910172107,
+            "delta_speed_mps": 0.31265367694905793
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -1.1269592053320396,
+            "delta_speed_mps": 0.02902137122232455
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -1.0799458193153486,
+            "delta_speed_mps": 0.12849373497095784
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.013741454705206602,
+            "delta_speed_mps": 0.34224454898673606
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.5660741578605117,
+            "delta_speed_mps": -0.14928790785035442
+          }
+        ],
+        "old": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 382.54844709718503
+        },
+        "new": {
+          "seed": 200,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 175.6621329916623
+        },
+        "fixed_unit_intervention": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 387.54844703346976
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 1,
+        "perturbation": {
+          "seed": 6708,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 2.1448169620129254,
+            "delta_speed_mps": -0.7800980661285014
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 1.4497611915491277,
+            "delta_speed_mps": -0.5246345399436341
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.4378382641388069,
+            "delta_speed_mps": -0.7533905623689453
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -1.2663026673596518,
+            "delta_speed_mps": -0.6652018753583708
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.10586323617313434,
+            "delta_speed_mps": -0.984823008929845
+          }
+        ],
+        "old": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 382.6767581223338
+        },
+        "new": {
+          "seed": 200,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 175.69733577978042
+        },
+        "fixed_unit_intervention": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 387.6767580586192
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 2,
+        "perturbation": {
+          "seed": 6709,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -0.8248974810490883,
+            "delta_speed_mps": 0.09040822439967128
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -1.4191028043237035,
+            "delta_speed_mps": 0.9429397284298744
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.34317889810832813,
+            "delta_speed_mps": -0.3321933608481507
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.16258430391353756,
+            "delta_speed_mps": 1.5533605627241955
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.5731783454109142,
+            "delta_speed_mps": -0.32603018413042145
+          }
+        ],
+        "old": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.22934745358896
+        },
+        "new": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.22934527176324
+        },
+        "fixed_unit_intervention": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.22934527176324
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 3,
+        "perturbation": {
+          "seed": 6710,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.8615347783998452,
+            "delta_speed_mps": -0.2699559269212095
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.011776393951617213,
+            "delta_speed_mps": 0.39932766816044296
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.4385023661749252,
+            "delta_speed_mps": 0.44038136129490185
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -1.1756146781772328,
+            "delta_speed_mps": 0.6103587272733497
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 1.1726197273590404,
+            "delta_speed_mps": -0.6922442071659715
+          }
+        ],
+        "old": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.6995612222451
+        },
+        "new": {
+          "seed": 200,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 195.68957373958432
+        },
+        "fixed_unit_intervention": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 386.6995611585303
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 4,
+        "perturbation": {
+          "seed": 6711,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 3.2745133731982166,
+            "delta_speed_mps": -1.3108980687601235
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.16378065041814788,
+            "delta_speed_mps": 0.4947751251317074
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.9144127612452322,
+            "delta_speed_mps": 0.08350328182049245
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 1.8981042012664124,
+            "delta_speed_mps": -0.19206081574874545
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 1.2501418771392445,
+            "delta_speed_mps": 0.2660923691901031
+          }
+        ],
+        "old": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 383.4879745319406
+        },
+        "new": {
+          "seed": 200,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 174.99905865072867
+        },
+        "fixed_unit_intervention": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 388.48797446822573
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 5,
+        "perturbation": {
+          "seed": 6712,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -0.03113056666762606,
+            "delta_speed_mps": -0.6199402066118606
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.9672970389233622,
+            "delta_speed_mps": -0.6730583613102183
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.2725161774572701,
+            "delta_speed_mps": 0.6082467038592781
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.31314852547634414,
+            "delta_speed_mps": -0.36716235967577665
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.5384711650058805,
+            "delta_speed_mps": 0.3922495605546659
+          }
+        ],
+        "old": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.5969053093635
+        },
+        "new": {
+          "seed": 200,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 195.3820923622797
+        },
+        "fixed_unit_intervention": {
+          "seed": 200,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.5969031275389
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      }
+    ]
+  },
+  {
+    "original_seed": 203,
+    "original_fixed_units": [
+      1,
+      20,
+      21,
+      15
+    ],
+    "metrics": {
+      "replicate_count": 6,
+      "target_regression_retained_count": 6,
+      "target_regression_retention_rate": 1.0,
+      "targeted_rescue_among_retained_count": 6,
+      "targeted_rescue_among_retained_rate": 1.0
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "perturbation": {
+          "seed": 6713,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.1364736604889763,
+            "delta_speed_mps": -0.8947762856129368
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.347487298414314,
+            "delta_speed_mps": -0.056474128511919866
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.460358133588241,
+            "delta_speed_mps": -0.47528839137443785
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 2.3220704862560946,
+            "delta_speed_mps": 0.3604568590891743
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 1.9218327029834086,
+            "delta_speed_mps": -0.19493122445459155
+          }
+        ],
+        "old": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.5996078891195
+        },
+        "new": {
+          "seed": 203,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 177.08005762360426
+        },
+        "fixed_unit_intervention": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.5996057072955
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 1,
+        "perturbation": {
+          "seed": 6714,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -0.6738443561946427,
+            "delta_speed_mps": -0.6279694458588763
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -1.9122130418955994,
+            "delta_speed_mps": 0.16333883228022328
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.8721461895201895,
+            "delta_speed_mps": 0.37330275103639354
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.04440909106751558,
+            "delta_speed_mps": 0.4684561210852118
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.42793252383319574,
+            "delta_speed_mps": 0.5396503603086267
+          }
+        ],
+        "old": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 379.9493739762887
+        },
+        "new": {
+          "seed": 203,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 196.12428126189374
+        },
+        "fixed_unit_intervention": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 389.9493736034416
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 2,
+        "perturbation": {
+          "seed": 6715,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.16014990895829542,
+            "delta_speed_mps": 0.5916065128854129
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -2.087026810280904,
+            "delta_speed_mps": 0.23961220498716235
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.3193177689620919,
+            "delta_speed_mps": 0.2267625768957157
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.15555409330538686,
+            "delta_speed_mps": 0.04633552064289711
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.3951083216664926,
+            "delta_speed_mps": 0.12730239949154504
+          }
+        ],
+        "old": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.51511381668746
+        },
+        "new": {
+          "seed": 203,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 193.70588759688926
+        },
+        "fixed_unit_intervention": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.5151116348608
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 3,
+        "perturbation": {
+          "seed": 6716,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -1.5498894881178613,
+            "delta_speed_mps": -1.7803313473060098
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 1.5273470491594066,
+            "delta_speed_mps": 0.22706820136573855
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.64644578310959,
+            "delta_speed_mps": -0.8499424286840207
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 1.2718078020986603,
+            "delta_speed_mps": 0.27546620445729814
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.15835050406954862,
+            "delta_speed_mps": -0.07775007074013064
+          }
+        ],
+        "old": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 378.3819117034969
+        },
+        "new": {
+          "seed": 203,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 195.20462264328972
+        },
+        "fixed_unit_intervention": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 388.3819113306505
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 4,
+        "perturbation": {
+          "seed": 6717,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.8458748383333073,
+            "delta_speed_mps": 0.446556383627994
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.40242392036028346,
+            "delta_speed_mps": 0.429532294179127
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -1.4491435194396847,
+            "delta_speed_mps": -0.6261176609559622
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.2524223022320216,
+            "delta_speed_mps": -0.3194205050243513
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.08875737650176242,
+            "delta_speed_mps": -0.26099284437781195
+          }
+        ],
+        "old": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 382.1138086685083
+        },
+        "new": {
+          "seed": 203,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 172.57278922794302
+        },
+        "fixed_unit_intervention": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 387.1138086047929
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 5,
+        "perturbation": {
+          "seed": 6718,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.425344828906379,
+            "delta_speed_mps": 0.2988000166582914
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.6387769070040002,
+            "delta_speed_mps": 0.5335551084140551
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.33458613165982753,
+            "delta_speed_mps": -0.8177049325022804
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.10768995930080935,
+            "delta_speed_mps": -1.0420594008284676
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.1330881812154954,
+            "delta_speed_mps": -0.13887021588783727
+          }
+        ],
+        "old": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.6046248388993
+        },
+        "new": {
+          "seed": 203,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 175.38989276745303
+        },
+        "fixed_unit_intervention": {
+          "seed": 203,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 386.6046247751844
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      }
+    ]
+  },
+  {
+    "original_seed": 210,
+    "original_fixed_units": [
+      1,
+      20,
+      21,
+      15
+    ],
+    "metrics": {
+      "replicate_count": 6,
+      "target_regression_retained_count": 5,
+      "target_regression_retention_rate": 0.8333333333333334,
+      "targeted_rescue_among_retained_count": 5,
+      "targeted_rescue_among_retained_rate": 1.0
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "perturbation": {
+          "seed": 6719,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.09055537113080782,
+            "delta_speed_mps": -0.5227113996915259
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -2.0090610761069976,
+            "delta_speed_mps": 0.2600419420852559
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.2918882079195247,
+            "delta_speed_mps": 0.1385068546861818
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.7348407206453781,
+            "delta_speed_mps": -1.0313176107656725
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 1.4694869754920632,
+            "delta_speed_mps": -0.3126368090295572
+          }
+        ],
+        "old": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.77692853131424
+        },
+        "new": {
+          "seed": 210,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 198.17368890296225
+        },
+        "fixed_unit_intervention": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 385.7769284675993
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 1,
+        "perturbation": {
+          "seed": 6720,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -1.276552954260408,
+            "delta_speed_mps": -0.5996453765200354
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.22757404576750634,
+            "delta_speed_mps": 0.34670128525955385
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.5081359077555851,
+            "delta_speed_mps": -0.7222273496328507
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -2.6403944831082624,
+            "delta_speed_mps": 0.8282881261365729
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -1.2372066363351057,
+            "delta_speed_mps": 0.44025030571472795
+          }
+        ],
+        "old": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 379.3636598198257
+        },
+        "new": {
+          "seed": 210,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 7,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 212.86455845245737
+        },
+        "fixed_unit_intervention": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 389.36365944697906
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 2,
+        "perturbation": {
+          "seed": 6721,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 2.334803799762203,
+            "delta_speed_mps": 0.14482617064719716
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.598770823790293,
+            "delta_speed_mps": 0.490760754850657
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.5998519209302852,
+            "delta_speed_mps": -0.6946755880242382
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.10340045944619833,
+            "delta_speed_mps": -1.3133765710237668
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.8753170305600873,
+            "delta_speed_mps": -0.5564970975843725
+          }
+        ],
+        "old": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 383.4216995021489
+        },
+        "new": {
+          "seed": 210,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 177.80864532643824
+        },
+        "fixed_unit_intervention": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 388.4216994384338
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 3,
+        "perturbation": {
+          "seed": 6722,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 1.555170220457927,
+            "delta_speed_mps": -0.24991197411440189
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.23774151792914136,
+            "delta_speed_mps": -0.4998528304788693
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.09372376058687416,
+            "delta_speed_mps": 0.17934314195122375
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -1.0706154006369017,
+            "delta_speed_mps": 0.27115910164268087
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.3276279041123448,
+            "delta_speed_mps": -0.4842643024630586
+          }
+        ],
+        "old": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 382.40522303598743
+        },
+        "new": {
+          "seed": 210,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 196.3128911356835
+        },
+        "fixed_unit_intervention": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 387.4052229722727
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 4,
+        "perturbation": {
+          "seed": 6723,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.12219820695180227,
+            "delta_speed_mps": -0.021053010524626662
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.05860034396320771,
+            "delta_speed_mps": 0.9504913954476133
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.3083891304263962,
+            "delta_speed_mps": -0.5333429644705484
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.5671907264242161,
+            "delta_speed_mps": -0.10070677149685124
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.14328288031557102,
+            "delta_speed_mps": 0.9088947538354709
+          }
+        ],
+        "old": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.10956640063506
+        },
+        "new": {
+          "seed": 210,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 199.0210975832898
+        },
+        "fixed_unit_intervention": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.10956421880945
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 5,
+        "perturbation": {
+          "seed": 6724,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -1.0562865898158216,
+            "delta_speed_mps": 0.09222545675116803
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.6835418523381566,
+            "delta_speed_mps": 0.4315358274410245
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.4611583546890974,
+            "delta_speed_mps": 0.17087415921395718
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.4294397535612046,
+            "delta_speed_mps": 0.33831829113420986
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -1.9989496073463846,
+            "delta_speed_mps": -1.0907712184131324
+          }
+        ],
+        "old": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 379.9990486842331
+        },
+        "new": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 379.9990486096312
+        },
+        "fixed_unit_intervention": {
+          "seed": 210,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 384.9990486205179
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      }
+    ]
+  },
+  {
+    "original_seed": 213,
+    "original_fixed_units": [
+      1,
+      20,
+      21,
+      15
+    ],
+    "metrics": {
+      "replicate_count": 6,
+      "target_regression_retained_count": 5,
+      "target_regression_retention_rate": 0.8333333333333334,
+      "targeted_rescue_among_retained_count": 5,
+      "targeted_rescue_among_retained_rate": 1.0
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "perturbation": {
+          "seed": 6725,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -2.1619792037086913,
+            "delta_speed_mps": -0.04871352817581548
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 1.528171142520131,
+            "delta_speed_mps": 0.5927029351910329
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.6086233591229,
+            "delta_speed_mps": 0.14030727898808915
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.7377896724918016,
+            "delta_speed_mps": 0.29135343282807435
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.24435297682162993,
+            "delta_speed_mps": -0.2744050214067975
+          }
+        ],
+        "old": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 378.8087926793839
+        },
+        "new": {
+          "seed": 213,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 7,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 212.3108778183729
+        },
+        "fixed_unit_intervention": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 388.8087923065371
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 1,
+        "perturbation": {
+          "seed": 6726,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -1.6761252947310603,
+            "delta_speed_mps": -0.19964959096723303
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.16537139662485625,
+            "delta_speed_mps": 0.31344547267017714
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.19752120530733805,
+            "delta_speed_mps": -0.7265086527437856
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.13004748555136106,
+            "delta_speed_mps": 0.007174881170361738
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.3764665098961706,
+            "delta_speed_mps": -0.20522414372052808
+          }
+        ],
+        "old": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 379.20408495068654
+        },
+        "new": {
+          "seed": 213,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 194.00511679945697
+        },
+        "fixed_unit_intervention": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 389.20408457784004
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 2,
+        "perturbation": {
+          "seed": 6727,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.3145985205499266,
+            "delta_speed_mps": 0.5665404607282479
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -1.6169786554794943,
+            "delta_speed_mps": 0.40870585412952926
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.4886335204915886,
+            "delta_speed_mps": 0.9040677909140629
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.5683421784147715,
+            "delta_speed_mps": -0.7695084362446517
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.09982610092729265,
+            "delta_speed_mps": -0.050162294486195504
+          }
+        ],
+        "old": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.654522796985
+        },
+        "new": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.65452272238286
+        },
+        "fixed_unit_intervention": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.65452061515833
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 3,
+        "perturbation": {
+          "seed": 6728,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 1.3443310119049412,
+            "delta_speed_mps": -0.24238416837258125
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.8592185970993079,
+            "delta_speed_mps": 0.9146072639273317
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.43225861445011016,
+            "delta_speed_mps": -0.02804472059448423
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.42888288921543527,
+            "delta_speed_mps": 0.44710519438034274
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -1.5482740640249295,
+            "delta_speed_mps": -0.5619053082508865
+          }
+        ],
+        "old": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 382.1989005108795
+        },
+        "new": {
+          "seed": 213,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 178.18324561175433
+        },
+        "fixed_unit_intervention": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 387.1989004471648
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 4,
+        "perturbation": {
+          "seed": 6729,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 1.6747391133244018,
+            "delta_speed_mps": -0.9088167644090229
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.7205374421378182,
+            "delta_speed_mps": -0.3273325151174441
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.5244042005217151,
+            "delta_speed_mps": -0.2561968224442495
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.754874579550831,
+            "delta_speed_mps": -1.2337069734897186
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -1.1549472330565895,
+            "delta_speed_mps": 0.994693148803686
+          }
+        ],
+        "old": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 382.1294490546773
+        },
+        "new": {
+          "seed": 213,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 177.7131148745113
+        },
+        "fixed_unit_intervention": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 387.12944899096254
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 5,
+        "perturbation": {
+          "seed": 6730,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -0.5168348757042039,
+            "delta_speed_mps": 0.8309785278366483
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.7680500131192332,
+            "delta_speed_mps": 0.7778816082340558
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -1.6734458201534907,
+            "delta_speed_mps": 0.34348088964703144
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -1.2519448595504044,
+            "delta_speed_mps": -0.5784709272812887
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.0635904232352461,
+            "delta_speed_mps": 0.11283047361711418
+          }
+        ],
+        "old": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.98175224099634
+        },
+        "new": {
+          "seed": 213,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 177.3874190989681
+        },
+        "fixed_unit_intervention": {
+          "seed": 213,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.9817500591688
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      }
+    ]
+  },
+  {
+    "original_seed": 234,
+    "original_fixed_units": [
+      1,
+      20,
+      21,
+      15
+    ],
+    "metrics": {
+      "replicate_count": 6,
+      "target_regression_retained_count": 5,
+      "target_regression_retention_rate": 0.8333333333333334,
+      "targeted_rescue_among_retained_count": 5,
+      "targeted_rescue_among_retained_rate": 1.0
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "perturbation": {
+          "seed": 6731,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.6008582096965048,
+            "delta_speed_mps": 0.32686333022687447
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.8365908933713843,
+            "delta_speed_mps": 0.6357973156776688
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.517492494935467,
+            "delta_speed_mps": 0.453920126837345
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.26037137381730724,
+            "delta_speed_mps": -0.36009251867549713
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 1.3751827415358642,
+            "delta_speed_mps": 0.0003139972620205591
+          }
+        ],
+        "old": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.7969762078307
+        },
+        "new": {
+          "seed": 234,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 199.16067396731248
+        },
+        "fixed_unit_intervention": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.7969740260046
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 1,
+        "perturbation": {
+          "seed": 6732,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.5983231036047298,
+            "delta_speed_mps": 0.5423591748949542
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.41073005639775195,
+            "delta_speed_mps": 0.20484790053817234
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.3255795635619714,
+            "delta_speed_mps": -0.7887492120216879
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 1.174990467497587,
+            "delta_speed_mps": -0.9451993973359802
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 1.4349379193611969,
+            "delta_speed_mps": 0.4304485556696578
+          }
+        ],
+        "old": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.92373860853996
+        },
+        "new": {
+          "seed": 234,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 176.99551172775608
+        },
+        "fixed_unit_intervention": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.92373642671345
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 2,
+        "perturbation": {
+          "seed": 6733,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.4601720108490992,
+            "delta_speed_mps": -0.04548926348700096
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.41574908372813874,
+            "delta_speed_mps": -0.1642811346133035
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.41757759743444767,
+            "delta_speed_mps": 1.0053741086076253
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.15371342487694123,
+            "delta_speed_mps": -0.23021222362294344
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -1.0251104079550033,
+            "delta_speed_mps": -1.4267443517722112
+          }
+        ],
+        "old": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.43287845275535
+        },
+        "new": {
+          "seed": 234,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 196.936003554433
+        },
+        "fixed_unit_intervention": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 386.43287838903984
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 3,
+        "perturbation": {
+          "seed": 6734,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -0.048951037841444306,
+            "delta_speed_mps": -0.40761719651096073
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -1.2192505411329253,
+            "delta_speed_mps": 1.038171946818236
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 1.8116420867655374,
+            "delta_speed_mps": 0.5241211087338565
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.001575621325457311,
+            "delta_speed_mps": -0.7509725222415324
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.2081489420377587,
+            "delta_speed_mps": -0.03528470868116508
+          }
+        ],
+        "old": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.70647864424984
+        },
+        "new": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.70647856964916
+        },
+        "fixed_unit_intervention": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.7064764624251
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 4,
+        "perturbation": {
+          "seed": 6735,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -0.10575578392525685,
+            "delta_speed_mps": -0.32522530270141303
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.148263717204303,
+            "delta_speed_mps": -0.09895762009351916
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.29527533648101106,
+            "delta_speed_mps": -0.23885483089469958
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.41710208180784564,
+            "delta_speed_mps": -0.042490803903847185
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.5770871979018267,
+            "delta_speed_mps": 0.3284250581616624
+          }
+        ],
+        "old": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.69910903445196
+        },
+        "new": {
+          "seed": 234,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 5,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down"
+          ],
+          "final_ego_x_m": 177.11238614680963
+        },
+        "fixed_unit_intervention": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.6991068526272
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      },
+      {
+        "replicate": 5,
+        "perturbation": {
+          "seed": 6736,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -1.4706731592264406,
+            "delta_speed_mps": 0.377007961635286
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.020654724209842035,
+            "delta_speed_mps": 0.5430624941043267
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.24864794610738628,
+            "delta_speed_mps": 0.23602862122069534
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.3141266893925788,
+            "delta_speed_mps": -0.42859766989168013
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.7821456233751938,
+            "delta_speed_mps": 0.24748891978536677
+          }
+        ],
+        "old": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 379.7555316177531
+        },
+        "new": {
+          "seed": 234,
+          "outcome": "collision",
+          "collision": true,
+          "completed": false,
+          "steps": 6,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down"
+          ],
+          "final_ego_x_m": 198.11236549102256
+        },
+        "fixed_unit_intervention": {
+          "seed": 234,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 389.755531244906
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": true,
+        "targeted_rescue_if_target": true
+      }
+    ]
+  },
+  {
+    "original_seed": 247,
+    "original_fixed_units": [
+      1,
+      20,
+      21,
+      15
+    ],
+    "metrics": {
+      "replicate_count": 6,
+      "target_regression_retained_count": 0,
+      "target_regression_retention_rate": 0.0,
+      "targeted_rescue_among_retained_count": 0,
+      "targeted_rescue_among_retained_rate": 0.0
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "perturbation": {
+          "seed": 6737,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 2.0945635812845826,
+            "delta_speed_mps": 0.7864044070441635
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.5507485039722566,
+            "delta_speed_mps": -0.3043424855472545
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.8164661020570968,
+            "delta_speed_mps": 0.4593288077198937
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": 0.9686150183274257,
+            "delta_speed_mps": 0.9127127662788562
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -0.5303248175167197,
+            "delta_speed_mps": 0.06950441478639506
+          }
+        ],
+        "old": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 383.56640622550947
+        },
+        "new": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 388.5664061617942
+        },
+        "fixed_unit_intervention": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 16,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 388.5664061617942
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 1,
+        "perturbation": {
+          "seed": 6738,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.14689161767099027,
+            "delta_speed_mps": -0.29217961835083717
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 1.4412476259772107,
+            "delta_speed_mps": 0.6524532933142451
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.22916838156507355,
+            "delta_speed_mps": 0.3935357763423753
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.6427815773652734,
+            "delta_speed_mps": 0.9164579183403818
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -1.1252263567681537,
+            "delta_speed_mps": 0.2917296647926992
+          }
+        ],
+        "old": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.9715838466587
+        },
+        "new": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.971583772058
+        },
+        "fixed_unit_intervention": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.97158166483393
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 2,
+        "perturbation": {
+          "seed": 6739,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.32917339564952686,
+            "delta_speed_mps": -0.24744733342792682
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.44008759396546376,
+            "delta_speed_mps": -0.2004340928021586
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.03504046925187179,
+            "delta_speed_mps": 0.8655891000637674
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.5847475634938636,
+            "delta_speed_mps": 0.7524656534745302
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -1.3804639986679605,
+            "delta_speed_mps": 0.7028504755551167
+          }
+        ],
+        "old": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.18070499559104
+        },
+        "new": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.1807049209902
+        },
+        "fixed_unit_intervention": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.18070281376583
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 3,
+        "perturbation": {
+          "seed": 6740,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.21349388092585497,
+            "delta_speed_mps": 0.36159829751351386
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.42030265717924753,
+            "delta_speed_mps": 0.30677053572023144
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": -0.008964840035777138,
+            "delta_speed_mps": 0.42123145722838595
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.2506415861057174,
+            "delta_speed_mps": -0.002009094724603709
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 1.280492630656335,
+            "delta_speed_mps": -0.22650530336595057
+          }
+        ],
+        "old": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.43045285943214
+        },
+        "new": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.43045278483
+        },
+        "fixed_unit_intervention": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.4304506776059
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 4,
+        "perturbation": {
+          "seed": 6741,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": -0.2682943127955367,
+            "delta_speed_mps": -0.7830940312631152
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": -0.25956033594670164,
+            "delta_speed_mps": -0.7749107715343351
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.5507162383194211,
+            "delta_speed_mps": 0.3157770627472609
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.22783006128410893,
+            "delta_speed_mps": 0.42778406159009347
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": -2.283370193811602,
+            "delta_speed_mps": 0.2995402075451531
+          }
+        ],
+        "old": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.26184926844473
+        },
+        "new": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 380.26184919384497
+        },
+        "fixed_unit_intervention": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 370.2618470866202
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      },
+      {
+        "replicate": 5,
+        "perturbation": {
+          "seed": 6742,
+          "position_std_m": 1.0,
+          "speed_std_mps": 0.5
+        },
+        "vehicle_deltas": [
+          {
+            "road_vehicle_index": 0,
+            "is_ego": true,
+            "delta_x_m": 0.5911746887820172,
+            "delta_speed_mps": 0.2514879901664389
+          },
+          {
+            "road_vehicle_index": 1,
+            "is_ego": false,
+            "delta_x_m": 0.3069376768162926,
+            "delta_speed_mps": 0.6083720701487798
+          },
+          {
+            "road_vehicle_index": 2,
+            "is_ego": false,
+            "delta_x_m": 0.9137372897190595,
+            "delta_speed_mps": 0.38872162450671205
+          },
+          {
+            "road_vehicle_index": 3,
+            "is_ego": false,
+            "delta_x_m": -0.24238352395086876,
+            "delta_speed_mps": 0.4684775206935448
+          },
+          {
+            "road_vehicle_index": 4,
+            "is_ego": false,
+            "delta_x_m": 0.019618046984412735,
+            "delta_speed_mps": -0.15803647487816505
+          }
+        ],
+        "old": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 17,
+          "actions": [
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.7420674828798
+        },
+        "new": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 381.74206740827805
+        },
+        "fixed_unit_intervention": {
+          "seed": 247,
+          "outcome": "completed",
+          "collision": false,
+          "completed": true,
+          "steps": 15,
+          "actions": [
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "slow_down",
+            "proceed",
+            "proceed",
+            "proceed",
+            "proceed"
+          ],
+          "final_ego_x_m": 371.74206530105425
+        },
+        "fixed_units": [
+          1,
+          20,
+          21,
+          15
+        ],
+        "intervention_step": 0,
+        "remains_target_regression": false,
+        "targeted_rescue_if_target": false
+      }
+    ]
+  }
+]

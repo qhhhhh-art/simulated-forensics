@@ -1,0 +1,44 @@
+{
+  "project": "模鉴 · ModelForensics",
+  "experiment_type": "highway_env_exhaustive_single_unit_and_fixed_unit_1_validation",
+  "selection_and_evaluation_separation": {
+    "unit_selection": "unit 1 selected by the original six-case contribution rule",
+    "extended_and_perturbation_rule": "freeze unit 1; no reselection on evaluation scenarios"
+  },
+  "original_exhaustive_single_unit": {
+    "case_count": 6,
+    "unit_1_rescue_count": 6,
+    "unit_1_rescue_rate": 1.0,
+    "mean_other_single_unit_rescue_rate": 0.24637681159420288,
+    "unit_1_shift_rank_1_case_count": 6,
+    "unit_1_shift_strictly_largest_case_count": 6,
+    "evaluated_units_per_case": 24,
+    "control_type": "exhaustive_all_single_units_not_random_sampling"
+  },
+  "extended_fixed_unit_1_with_exhaustive_controls": {
+    "case_count": 5,
+    "unit_1_rescue_count": 5,
+    "unit_1_rescue_rate": 1.0,
+    "mean_other_single_unit_rescue_rate": 0.2956521739130435,
+    "unit_1_shift_rank_1_case_count": 5,
+    "unit_1_shift_strictly_largest_case_count": 5,
+    "evaluated_units_per_case": 24,
+    "control_type": "exhaustive_all_single_units_not_random_sampling"
+  },
+  "perturbation_fixed_unit_1": {
+    "total_perturbed_scenarios": 36,
+    "target_regression_retained_count": 26,
+    "target_regression_retention_rate": 0.7222222222222222,
+    "unit_1_rescue_among_retained_count": 26,
+    "unit_1_rescue_among_retained_rate": 1.0,
+    "replicates_per_original_case": 6,
+    "position_std_m": 1.0,
+    "speed_std_mps": 0.5
+  },
+  "limitations": [
+    "Exhaustive controls establish specificity within this 24-unit h2 layer only.",
+    "Unit 1 was selected on original cases; original-case effect sizes remain exploratory.",
+    "Extended transfer and perturbation results do not establish a unique or complete causal circuit.",
+    "Loss of target-regression status under perturbation is reported separately from intervention failure."
+  ]
+}

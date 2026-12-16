@@ -1,0 +1,1364 @@
+[
+  {
+    "seed": 200,
+    "first_divergence_step": 0,
+    "targeted_unit": 1,
+    "targeted_unit_rescued": true,
+    "targeted_shift_rank": 1,
+    "targeted_shift_strictly_largest": true,
+    "other_unit_mean_rescue_rate": 0.2608695652173913,
+    "all_unit_results": [
+      {
+        "unit": 0,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0005102096828339953,
+        "patched_probability": 0.5668323178935888,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 1,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.32216328560085444,
+        "patched_probability": 0.2451792419755683,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 2,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.0693956064002837,
+        "patched_probability": 0.49794692117613903,
+        "immediate_holdout_action_flip_rate": 0.03125
+      },
+      {
+        "unit": 3,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0032993924086468507,
+        "patched_probability": 0.5640431351677759,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 4,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00021141780558098233,
+        "patched_probability": 0.5671311097708418,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 5,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.005211480573812488,
+        "patched_probability": 0.5621310470026103,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 6,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.05321593842457817,
+        "patched_probability": 0.5141265891518446,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 7,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.2037749389182117e-05,
+        "patched_probability": 0.5673304898270336,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 8,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 7.046058773563235e-05,
+        "patched_probability": 0.5672720669886872,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 9,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.12822257196550807,
+        "patched_probability": 0.43911995561091466,
+        "immediate_holdout_action_flip_rate": 0.125
+      },
+      {
+        "unit": 10,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00043751608292952326,
+        "patched_probability": 0.5669050114934933,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 11,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.8276450908238928e-08,
+        "patched_probability": 0.5673425092999719,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 12,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.02179130032558607,
+        "patched_probability": 0.5455512272508367,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 13,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0017309465093975351,
+        "patched_probability": 0.5656115810670252,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 14,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.04722865868160109,
+        "patched_probability": 0.5201138688948217,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 15,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.20050198023511334,
+        "patched_probability": 0.3668405473413094,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 16,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.17098274262380098,
+        "patched_probability": 0.39635978495262175,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 17,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.0590868234627848e-06,
+        "patched_probability": 0.5673414684895993,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 18,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.021467322000707223,
+        "patched_probability": 0.5458752055757156,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 19,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 2.0310467514494945e-06,
+        "patched_probability": 0.5673404965296713,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 20,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.3066518537667676,
+        "patched_probability": 0.2606906738096551,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 21,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.2482492961639966,
+        "patched_probability": 0.3190932314124261,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 22,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.4480759353593413e-07,
+        "patched_probability": 0.5673420827688292,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 23,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.425755062431591e-08,
+        "patched_probability": 0.5673424833188722,
+        "immediate_holdout_action_flip_rate": 0.0
+      }
+    ]
+  },
+  {
+    "seed": 203,
+    "first_divergence_step": 0,
+    "targeted_unit": 1,
+    "targeted_unit_rescued": true,
+    "targeted_shift_rank": 1,
+    "targeted_shift_strictly_largest": true,
+    "other_unit_mean_rescue_rate": 0.2608695652173913,
+    "all_unit_results": [
+      {
+        "unit": 0,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0005246145059116802,
+        "patched_probability": 0.559218049554349,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 1,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.32004874051535764,
+        "patched_probability": 0.23969392354490304,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 2,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.06912391596417927,
+        "patched_probability": 0.4906187480960814,
+        "immediate_holdout_action_flip_rate": 0.03125
+      },
+      {
+        "unit": 3,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0032416539149296986,
+        "patched_probability": 0.5565010101453309,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 4,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00021966979958742971,
+        "patched_probability": 0.5595229942606732,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 5,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.005272384192449353,
+        "patched_probability": 0.5544702798678113,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 6,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.05313762136543099,
+        "patched_probability": 0.5066050426948296,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 7,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.2477973651559005e-05,
+        "patched_probability": 0.5597301860866091,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 8,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 6.853424368535865e-05,
+        "patched_probability": 0.5596741298165753,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 9,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.1285020155287191,
+        "patched_probability": 0.4312406485315416,
+        "immediate_holdout_action_flip_rate": 0.125
+      },
+      {
+        "unit": 10,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0004248134699574857,
+        "patched_probability": 0.5593178505903031,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 11,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.7589878220647392e-08,
+        "patched_probability": 0.5597426464703824,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 12,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.02230971910791868,
+        "patched_probability": 0.537432944952342,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 13,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0017789916942165807,
+        "patched_probability": 0.557963672366044,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 14,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.047014570546444645,
+        "patched_probability": 0.512728093513816,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 15,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.19869794914006594,
+        "patched_probability": 0.36104471492019474,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 16,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.16960579531645742,
+        "patched_probability": 0.39013686874380327,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 17,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.1053320327913951e-06,
+        "patched_probability": 0.5597415587282278,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 18,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.021676424609466727,
+        "patched_probability": 0.5380662394507939,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 19,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.9816720379095543e-06,
+        "patched_probability": 0.5597406823882227,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 20,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.30336473654070073,
+        "patched_probability": 0.25637792751955996,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 21,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.24744339332219972,
+        "patched_probability": 0.31229927073806096,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 22,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.2442647629759023e-07,
+        "patched_probability": 0.5597422396337843,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 23,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.6148963428471745e-08,
+        "patched_probability": 0.5597426179112972,
+        "immediate_holdout_action_flip_rate": 0.0
+      }
+    ]
+  },
+  {
+    "seed": 210,
+    "first_divergence_step": 0,
+    "targeted_unit": 1,
+    "targeted_unit_rescued": true,
+    "targeted_shift_rank": 1,
+    "targeted_shift_strictly_largest": true,
+    "other_unit_mean_rescue_rate": 0.21739130434782608,
+    "all_unit_results": [
+      {
+        "unit": 0,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0005233327609731608,
+        "patched_probability": 0.6008539716461829,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 1,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.32977922640749624,
+        "patched_probability": 0.2715980779996599,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 2,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.06962725495865496,
+        "patched_probability": 0.5317500494485011,
+        "immediate_holdout_action_flip_rate": 0.03125
+      },
+      {
+        "unit": 3,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.003334851427184038,
+        "patched_probability": 0.598042452979972,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 4,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00023783960706802443,
+        "patched_probability": 0.6011394648000881,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 5,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.005199820968577629,
+        "patched_probability": 0.5961774834385785,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 6,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.05313450555909094,
+        "patched_probability": 0.5482427988480651,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 7,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.297308999859137e-05,
+        "patched_probability": 0.6013643313171575,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 8,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 6.963525576597629e-05,
+        "patched_probability": 0.6013076691513901,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 9,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.13242159253349473,
+        "patched_probability": 0.4689557118736614,
+        "immediate_holdout_action_flip_rate": 0.125
+      },
+      {
+        "unit": 10,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00043582934683150665,
+        "patched_probability": 0.6009414750603246,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 11,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.8464341167145903e-08,
+        "patched_probability": 0.6013772859428149,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 12,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.023410031644904628,
+        "patched_probability": 0.5779672727622515,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 13,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0018038669532018936,
+        "patched_probability": 0.5995734374539542,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 14,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.04749679545017027,
+        "patched_probability": 0.5538805089569858,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 15,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.20784495968179045,
+        "patched_probability": 0.3935323447253657,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 16,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.1757437738460127,
+        "patched_probability": 0.42563353056114345,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 17,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.1878568907386367e-06,
+        "patched_probability": 0.6013761165502653,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 18,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0215839261009958,
+        "patched_probability": 0.5797933783061603,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 19,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 2.0379565990324977e-06,
+        "patched_probability": 0.6013752664505571,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 20,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.31742917819819433,
+        "patched_probability": 0.2839481262089618,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 21,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.25311720194541354,
+        "patched_probability": 0.3482601024617426,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 22,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.433193672159774e-07,
+        "patched_probability": 0.6013768610877889,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 23,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.766712180526156e-08,
+        "patched_probability": 0.6013772567400343,
+        "immediate_holdout_action_flip_rate": 0.0
+      }
+    ]
+  },
+  {
+    "seed": 213,
+    "first_divergence_step": 0,
+    "targeted_unit": 1,
+    "targeted_unit_rescued": true,
+    "targeted_shift_rank": 1,
+    "targeted_shift_strictly_largest": true,
+    "other_unit_mean_rescue_rate": 0.21739130434782608,
+    "all_unit_results": [
+      {
+        "unit": 0,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0005177880986957373,
+        "patched_probability": 0.6126295422102648,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 1,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.331941290306724,
+        "patched_probability": 0.2812060400022365,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 2,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.06948722767282411,
+        "patched_probability": 0.5436601026361364,
+        "immediate_holdout_action_flip_rate": 0.03125
+      },
+      {
+        "unit": 3,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0031910384065559905,
+        "patched_probability": 0.6099562919024045,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 4,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00026411100262357934,
+        "patched_probability": 0.6128832193063369,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 5,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.005276977819282602,
+        "patched_probability": 0.6078703524896779,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 6,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.05584004828640432,
+        "patched_probability": 0.5573072820225562,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 7,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.2559810220746925e-05,
+        "patched_probability": 0.6131347704987398,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 8,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 6.762543052662995e-05,
+        "patched_probability": 0.6130797048784339,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 9,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.13455075301108166,
+        "patched_probability": 0.4785965772978788,
+        "immediate_holdout_action_flip_rate": 0.125
+      },
+      {
+        "unit": 10,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0004220171624886859,
+        "patched_probability": 0.6127253131464718,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 11,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.7462787660349477e-08,
+        "patched_probability": 0.6131473128461729,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 12,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.023388204009132996,
+        "patched_probability": 0.5897591262998275,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 13,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0017015639414140749,
+        "patched_probability": 0.6114457663675464,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 14,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.046743654217692665,
+        "patched_probability": 0.5664036760912678,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 15,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.2075616377873788,
+        "patched_probability": 0.40558569252158166,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 16,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.17452387208069742,
+        "patched_probability": 0.43862345822826304,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 17,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.117069097222867e-06,
+        "patched_probability": 0.6131462132398633,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 18,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.02120843798746952,
+        "patched_probability": 0.591938892321491,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 19,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.8983017234797117e-06,
+        "patched_probability": 0.613145432007237,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 20,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.3175079491753845,
+        "patched_probability": 0.29563938113357596,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 21,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.25930241354982736,
+        "patched_probability": 0.3538449167591331,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 22,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.2283237877693836e-07,
+        "patched_probability": 0.6131469074765817,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 23,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.720681046066488e-08,
+        "patched_probability": 0.61314728310215,
+        "immediate_holdout_action_flip_rate": 0.0
+      }
+    ]
+  },
+  {
+    "seed": 234,
+    "first_divergence_step": 0,
+    "targeted_unit": 1,
+    "targeted_unit_rescued": true,
+    "targeted_shift_rank": 1,
+    "targeted_shift_strictly_largest": true,
+    "other_unit_mean_rescue_rate": 0.21739130434782608,
+    "all_unit_results": [
+      {
+        "unit": 0,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0005226328586293016,
+        "patched_probability": 0.5852889787417732,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 1,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.32667085917746164,
+        "patched_probability": 0.2591407524229409,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 2,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.06958599919499509,
+        "patched_probability": 0.5162256124054074,
+        "immediate_holdout_action_flip_rate": 0.03125
+      },
+      {
+        "unit": 3,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0031734945727358577,
+        "patched_probability": 0.5826381170276667,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 4,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00024518929350525465,
+        "patched_probability": 0.5855664223068973,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 5,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.005320550672166413,
+        "patched_probability": 0.5804910609282361,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 6,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.05534649057246177,
+        "patched_probability": 0.5304651210279407,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 7,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.2496402750583613e-05,
+        "patched_probability": 0.5857991151976519,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 8,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 6.751219963407884e-05,
+        "patched_probability": 0.5857440994007684,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 9,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.13215239021052355,
+        "patched_probability": 0.45365922138987896,
+        "immediate_holdout_action_flip_rate": 0.125
+      },
+      {
+        "unit": 10,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00041916883764481216,
+        "patched_probability": 0.5853924427627577,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 11,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.719136177857905e-08,
+        "patched_probability": 0.5858115944090407,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 12,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.022760691331077276,
+        "patched_probability": 0.5630509202693252,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 13,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0017169961841559944,
+        "patched_probability": 0.5840946154162465,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 14,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.046766096192426554,
+        "patched_probability": 0.539045515407976,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 15,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.20290850782426423,
+        "patched_probability": 0.3829031037761383,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 16,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.1714377251186297,
+        "patched_probability": 0.4143738864817728,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 17,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.0903546509011264e-06,
+        "patched_probability": 0.5858105212457516,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 18,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.02153853139326367,
+        "patched_probability": 0.5642730802071388,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 19,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.9040854916108074e-06,
+        "patched_probability": 0.5858097075149109,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 20,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.3102489025027982,
+        "patched_probability": 0.27556270909760433,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 21,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.2551912225778631,
+        "patched_probability": 0.33062038902253943,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 22,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.145691552270847e-07,
+        "patched_probability": 0.5858111970312473,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 23,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.671527031874234e-08,
+        "patched_probability": 0.5858115648851322,
+        "immediate_holdout_action_flip_rate": 0.0
+      }
+    ]
+  },
+  {
+    "seed": 247,
+    "first_divergence_step": 0,
+    "targeted_unit": 1,
+    "targeted_unit_rescued": true,
+    "targeted_shift_rank": 1,
+    "targeted_shift_strictly_largest": true,
+    "other_unit_mean_rescue_rate": 0.30434782608695654,
+    "all_unit_results": [
+      {
+        "unit": 0,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0005476622700026912,
+        "patched_probability": 0.5513189069157671,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 1,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.3184746319309303,
+        "patched_probability": 0.23339193725483962,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 2,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.06956263947388841,
+        "patched_probability": 0.48230392971188146,
+        "immediate_holdout_action_flip_rate": 0.03125
+      },
+      {
+        "unit": 3,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.003314733745218401,
+        "patched_probability": 0.5485518354405514,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 4,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00021197527326466403,
+        "patched_probability": 0.5516545939125052,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 5,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.005686972717171002,
+        "patched_probability": 0.5461795964685988,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 6,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.05236787780796759,
+        "patched_probability": 0.4994986913778023,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 7,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.3519845644460737e-05,
+        "patched_probability": 0.5518530493401254,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 8,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 7.04709946363069e-05,
+        "patched_probability": 0.5517960981911335,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 9,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.12766975677758197,
+        "patched_probability": 0.4241968124081879,
+        "immediate_holdout_action_flip_rate": 0.125
+      },
+      {
+        "unit": 10,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.00043769467087340086,
+        "patched_probability": 0.5514288745148964,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 11,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.888120781945446e-08,
+        "patched_probability": 0.551866550304562,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 12,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.022084208818083595,
+        "patched_probability": 0.5297823603676862,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 13,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.0019070727236809581,
+        "patched_probability": 0.5499594964620889,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 14,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.046850678423420056,
+        "patched_probability": 0.5050158907623498,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 15,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.19982091724767215,
+        "patched_probability": 0.3520456519380977,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 16,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.16908453808768892,
+        "patched_probability": 0.38278203109808095,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 17,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 1.2186851232609541e-06,
+        "patched_probability": 0.5518653505006466,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 18,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 0.02297803000221954,
+        "patched_probability": 0.5288885391835503,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 19,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 2.0721097589992965e-06,
+        "patched_probability": 0.5518644970760108,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 20,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.3024918538210939,
+        "patched_probability": 0.249374715364676,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 21,
+        "action_flipped": true,
+        "completed_without_collision": true,
+        "outcome": "completed",
+        "probability_shift_toward_old": 0.24377713749284052,
+        "patched_probability": 0.30808943169292935,
+        "immediate_holdout_action_flip_rate": 0.1875
+      },
+      {
+        "unit": 22,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.470555797775333e-07,
+        "patched_probability": 0.55186612213019,
+        "immediate_holdout_action_flip_rate": 0.0
+      },
+      {
+        "unit": 23,
+        "action_flipped": false,
+        "completed_without_collision": false,
+        "outcome": "collision",
+        "probability_shift_toward_old": 4.9743165919657883e-08,
+        "patched_probability": 0.5518665194426039,
+        "immediate_holdout_action_flip_rate": 0.0
+      }
+    ]
+  }
+]
