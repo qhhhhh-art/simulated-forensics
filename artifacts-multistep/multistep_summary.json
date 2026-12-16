@@ -1,0 +1,40 @@
+{
+  "project": "模鉴 · ModelForensics",
+  "experiment_type": "synthetic_multi_step_merge_intervention_validation",
+  "source_artifacts": "artifacts-quick",
+  "seed": 7,
+  "config": {
+    "horizon": 6,
+    "patch_layer": "h2",
+    "patch_size": 4,
+    "random_trials_per_case": 32,
+    "side_effect_scenarios_per_case": 80,
+    "intervention_schedule": "single patch at first behavioral divergence, then full replay"
+  },
+  "metrics": {
+    "scenario_count": 200,
+    "old_collision_count": 0,
+    "new_collision_count": 49,
+    "target_regression_count": 49,
+    "immediate_collision_regression_count": 14,
+    "delayed_collision_regression_count": 35,
+    "targeted_action_flip_rate": 0.20408163265306123,
+    "targeted_collision_avoidance_rate": 0.20408163265306123,
+    "mean_random_action_flip_rate": 0.13329081632653061,
+    "mean_random_collision_avoidance_rate": 0.13329081632653061,
+    "mean_side_effect_behavior_change_rate": 0.0,
+    "mean_side_effect_introduced_collision_rate": 0.0,
+    "targeted_effect_exceeds_all_random_case_count": 49,
+    "promising_evidence_case_count": 10
+  },
+  "interpretation": [
+    "Targeted patching is compared with matched-size random unit groups on the same cases.",
+    "Side effects are measured separately on baseline collision-free scenarios.",
+    "A promising result supports the tested intervention hypothesis; it does not prove a complete mechanism."
+  ],
+  "limitations": [
+    "Multi-step dynamics are synthetic and deterministic, not highway-env or real vehicle dynamics.",
+    "Units are ranked by exploratory h2-to-output contribution differences, not validated circuit discovery.",
+    "Activation patching evidence is not real-world safety certification or proof of a unique causal circuit."
+  ]
+}
