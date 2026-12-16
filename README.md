@@ -7,7 +7,7 @@
 Hackbridge × neXus AI Hackathon 2027  
 赛道：Interpretability & Safety（可解释与安全）  
 团队：模拟法医  
-项目状态：轻量多步仿真与首轮干预对照已跑通，尚未完成 highway-env 迁移和完整机制因果验证
+项目状态：合成多步干预与 highway-env 行为回归已跑通，尚未完成 highway-env 内部机制干预
 
 ## 一句话介绍
 
@@ -41,7 +41,20 @@ AI 模型更新后，整体指标可能有所提升，但在部分旧模型原�
 9. 按隐藏单元对输出 logit 的贡献差选择 4 个 `h2` 单元，用旧模型激活进行单步定向替换，再重放后续过程；
 10. 对每个案例执行 32 次相同规模的随机单元替换，并在 80 个基线无碰撞场景上检查行为改变和新增碰撞。
 
-这是一套合成多步技术验证，不是完整车辆动力学、highway-env 实验或真实道路安全认证。干预结果为候选机制提供证据，但不能证明它是唯一或完整的因果机制。
+这是一套合成多步技术验证，不是完整车辆动力学或真实道路安全认证。干预结果为候选机制提供证据，但不能证明它是唯一或完整的因果机制。
+
+### highway-env 标准仿真验证
+
+仓库同时提供 `modelforensics/highway_experiment.py`，使用 `highway-env 1.12.2` 的标准 `merge-v1` 环境：
+
+1. 读取 6 辆车的原始运动学观测，缩放为 30 个模型输入；
+2. 用透明安全启发式生成“继续前进／减速让行”示范，训练旧模型 V1；
+3. 仅从 V1 继续训练得到 V2，更新数据全部来自仿真中的畅通状态，用于检验灾难性遗忘，不手工修改权重；
+4. 让 V1/V2 在相同的 50 个固定种子下分别运行完整汇流过程；
+5. 保存逐步车辆状态、动作、前进概率、首次决策分叉和碰撞结果；
+6. 重新加载模型并复跑所有目标案例。
+
+highway-env 仍是简化仿真，启发式教师也不是安全真值。本阶段证明的是标准仿真中的行为回归，尚未完成该环境下的内部机制干预。
 
 ## 快速运行
 
@@ -52,6 +65,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r requirements.txt
 .venv/Scripts/python.exe -m modelforensics.experiment --quick --output-dir artifacts-quick
 .venv/Scripts/python.exe -m modelforensics.diagnosis --artifacts artifacts-quick --output-dir artifacts-multistep
+.venv/Scripts/python.exe -m modelforensics.highway_experiment --output-dir artifacts-highway
 ```
 
 macOS 或 Linux 将 Python 路径替换为 `.venv/bin/python`。
@@ -84,6 +98,13 @@ macOS 或 Linux 将 Python 路径替换为 `.venv/bin/python`。
 - `multistep_comparison.json`：所有场景的新旧模型逐步轨迹和首次决策分叉；
 - `diagnostic_cases.json`：每个目标案例的定向干预、32 次随机对照、副作用检查和负结果。
 
+highway-env 实验生成在 `artifacts-highway/`：
+
+- `summary.json`：环境版本、训练数据、碰撞指标、目标种子和复跑验证；
+- `comparison.json`：50 个固定种子的完整新旧策略轨迹和首次决策分叉；
+- `regression_cases.json`：6 个“旧模型安全完成、新模型碰撞”案例的完整证据；
+- `old_model.npz`、`new_model.npz`：30 输入、24 隐藏单元的行为克隆策略参数。
+
 如果没有找到符合条件的案例，程序会如实报告，不会伪造案例。
 
 ## 2026-12-16 快速验证结果
@@ -113,6 +134,18 @@ macOS 或 Linux 将 Python 路径替换为 `.venv/bin/python`。
 
 这些结果支持继续研究当前 `h2` 单元组假设，但效果仍有限，不能宣称已经找到完整因果机制。零副作用观察也仅限于当前合成测试集。
 
+## 2026-12-17 highway-env 行为回归结果
+
+使用标准 `merge-v1`、固定训练与评估种子、50 个配对评估场景：
+
+- 旧模型碰撞 12 次，新模型碰撞 18 次；
+- 旧模型安全完成 38 个场景，新模型安全完成 32 个场景；
+- 找到 6 个“旧模型安全完成、新模型碰撞”的目标回归案例；
+- 目标种子为 `200、203、210、213、234、247`，重新加载模型后 6/6 完整复现；
+- 新模型在更新用畅通数据上的教师一致率由旧模型的 95.5% 提升至 100%，但汇流测试碰撞数同时增加。
+
+这展示了“更新分布指标改善，但旧有安全能力局部退化”的现象。旧模型仍有 12 个碰撞，因此不能宣称旧模型整体安全；结论只针对保存的配对回归案例。当前尚未对这些 highway-env 案例进行内部机制干预。
+
 ## 后续路线
 
 - [x] 确定赛道与问题定义
@@ -120,7 +153,8 @@ macOS 或 Linux 将 Python 路径替换为 `.venv/bin/python`。
 - [x] 导出目标案例的隐藏层激活
 - [x] 跑通轻量多步轨迹、首次决策分叉和定向干预
 - [x] 完成首轮随机对照与副作用检查并保留负结果
-- [ ] 迁移到 highway-env 多步汇流仿真
+- [x] 迁移到 highway-env 多步汇流仿真并复现 6 个行为回归案例
+- [ ] 在 highway-env 中接入定向干预、随机对照和副作用检查
 - [ ] 检查相邻场景扰动、更多随机种子和不同干预规模
 - [ ] 改进机制假设，解释当前尚未恢复的 39 个案例
 - [ ] 封装诊断工作台并录制演示视频
