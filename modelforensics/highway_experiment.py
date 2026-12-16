@@ -142,13 +142,47 @@ def _raw_observation_record(observation: np.ndarray) -> dict[str, Any]:
     }
 
 
+def patched_policy_output(
+    model: TinyMLP,
+    source_model: TinyMLP,
+    observation: np.ndarray,
+    units: Iterable[int],
+) -> tuple[float, dict[str, Any]]:
+    """Replace selected new-model h2 units with old-model values on one input."""
+    unit_array = np.asarray(list(units), dtype=int)
+    if unit_array.ndim != 1 or len(unit_array) == 0:
+        raise ValueError("At least one hidden unit is required")
+    if len(set(unit_array.tolist())) != len(unit_array):
+        raise ValueError("Patched hidden units must be unique")
+    if np.any(unit_array < 0) or np.any(unit_array >= model.hidden_dim):
+        raise ValueError("Patched hidden unit is outside the model hidden dimension")
+    features = flatten_observation(observation)
+    new_cache = model._forward(features)
+    old_cache = source_model._forward(features)
+    patched_h2 = new_cache["h2"].copy()
+    patched_h2[0, unit_array] = old_cache["h2"][0, unit_array]
+    patched_logit = patched_h2 @ model.W3 + model.b3
+    probability = float(model._sigmoid(patched_logit)[0, 0])
+    record = {
+        "layer": "h2",
+        "units": unit_array.tolist(),
+        "baseline_proceed_probability": float(model._sigmoid(new_cache["logits"])[0, 0]),
+        "patched_proceed_probability": probability,
+        "source_proceed_probability": float(source_model._sigmoid(old_cache["logits"])[0, 0]),
+        "activation_delta_old_minus_new": (old_cache["h2"][0, unit_array] - new_cache["h2"][0, unit_array]).tolist(),
+    }
+    return probability, record
+
+
 def rollout_policy(
     model: TinyMLP,
     seed: int,
     *,
     max_steps: int = 60,
+    source_model: TinyMLP | None = None,
+    intervention: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Run one deterministic paired-evaluation episode and save its trajectory."""
+    """Run one deterministic episode, optionally patching h2 at one step."""
     env = make_environment()
     trajectory: list[dict[str, Any]] = []
     try:
@@ -157,23 +191,34 @@ def rollout_policy(
         steps = 0
         while not done and steps < max_steps:
             probability = float(model.predict_proba(flatten_observation(observation))[0])
+            patch_record = None
+            if intervention is not None and steps == int(intervention["step"]):
+                if source_model is None:
+                    raise ValueError("source_model is required for an activation intervention")
+                probability, patch_record = patched_policy_output(
+                    model,
+                    source_model,
+                    observation,
+                    intervention["units"],
+                )
             action = ACTION_IDLE if probability >= 0.5 else ACTION_SLOWER
-            trajectory.append(
-                {
-                    "step": steps,
-                    "decision_time_s": float(steps / env.unwrapped.config["policy_frequency"]),
-                    "proceed_probability": probability,
-                    "action_id": action,
-                    "action": "proceed" if action == ACTION_IDLE else "slow_down",
-                    "observation": _raw_observation_record(observation),
-                }
-            )
+            record = {
+                "step": steps,
+                "decision_time_s": float(steps / env.unwrapped.config["policy_frequency"]),
+                "proceed_probability": probability,
+                "action_id": action,
+                "action": "proceed" if action == ACTION_IDLE else "slow_down",
+                "observation": _raw_observation_record(observation),
+            }
+            if patch_record is not None:
+                record["intervention"] = patch_record
+            trajectory.append(record)
             observation, reward, terminated, truncated, info = env.step(action)
             done = terminated or truncated
             steps += 1
         crashed = bool(env.unwrapped.vehicle.crashed)
         outcome = "collision" if crashed else ("completed" if done else "max_steps")
-        return {
+        result = {
             "seed": int(seed),
             "outcome": outcome,
             "collision": crashed,
@@ -183,6 +228,13 @@ def rollout_policy(
             "final_ego_x_m": float(env.unwrapped.vehicle.position[0]),
             "trajectory": trajectory,
         }
+        if intervention is not None:
+            result["intervention_schedule"] = {
+                "step": int(intervention["step"]),
+                "units": list(intervention["units"]),
+                "scope": "single h2 patch, then unmodified new-policy rollout",
+            }
+        return result
     finally:
         env.close()
 

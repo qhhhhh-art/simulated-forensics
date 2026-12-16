@@ -1,0 +1,56 @@
+{
+  "project": "模鉴 · ModelForensics",
+  "experiment_type": "highway_env_single_step_h2_activation_intervention",
+  "source_artifacts": "artifacts-highway",
+  "seed": 7,
+  "config": {
+    "patch_layer": "h2",
+    "patch_size": 4,
+    "hidden_dimension": 24,
+    "random_trials_per_case": 32,
+    "side_effect_scenarios_per_case": 32,
+    "intervention_schedule": "one patch at first behavioral divergence, then unmodified V2 rollout",
+    "unit_selection": "largest signed old-minus-new h2 contribution toward the old output logit"
+  },
+  "metrics": {
+    "paired_scenario_count": 50,
+    "target_regression_count": 6,
+    "target_regression_seeds": [
+      200,
+      203,
+      210,
+      213,
+      234,
+      247
+    ],
+    "first_divergence_steps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "targeted_action_flip_count": 6,
+    "targeted_action_flip_rate": 1.0,
+    "targeted_collision_avoidance_count": 6,
+    "targeted_collision_avoidance_rate": 1.0,
+    "mean_random_action_flip_rate": 0.7604166666666666,
+    "mean_random_collision_avoidance_rate": 0.7604166666666666,
+    "targeted_shift_exceeds_all_random_case_count": 6,
+    "mean_side_effect_behavior_change_rate": 0.40625,
+    "mean_side_effect_introduced_collision_rate": 0.0,
+    "promising_evidence_case_count": 6
+  },
+  "interpretation": [
+    "Targeted h2 patches are compared with matched-size random groups on identical seeds.",
+    "Side effects are measured on scenarios where both baseline models completed without collision.",
+    "A rescued episode supports the tested local intervention hypothesis, not a unique or complete circuit."
+  ],
+  "limitations": [
+    "highway-env is a simplified simulator and these results are not real-road safety evidence.",
+    "All six current target cases diverge at step zero; later-divergence mechanisms are not tested here.",
+    "Single-step h2 patching can miss distributed, multi-step, or output-layer causes.",
+    "Unit selection and random controls are exploratory; negative cases must be retained and reported."
+  ]
+}
