@@ -202,6 +202,36 @@ def patched_policy_output(
     return probability, record
 
 
+def ablated_policy_output(
+    model: TinyMLP,
+    observation: np.ndarray,
+    units: Iterable[int],
+) -> tuple[float, dict[str, Any]]:
+    """Temporarily set selected h2 activations to zero for one input only."""
+    unit_array = np.asarray(list(units), dtype=int)
+    if unit_array.ndim != 1 or len(unit_array) == 0:
+        raise ValueError("At least one hidden unit is required")
+    if len(set(unit_array.tolist())) != len(unit_array):
+        raise ValueError("Ablated hidden units must be unique")
+    if np.any(unit_array < 0) or np.any(unit_array >= model.hidden_dim):
+        raise ValueError("Ablated hidden unit is outside the model hidden dimension")
+    cache = model._forward(flatten_observation(observation))
+    ablated_h2 = cache["h2"].copy()
+    original = ablated_h2[0, unit_array].copy()
+    ablated_h2[0, unit_array] = 0.0
+    logit = ablated_h2 @ model.W3 + model.b3
+    probability = float(model._sigmoid(logit)[0, 0])
+    return probability, {
+        "layer": "h2",
+        "mode": "zero_ablation",
+        "units": unit_array.tolist(),
+        "baseline_proceed_probability": float(model._sigmoid(cache["logits"])[0, 0]),
+        "ablated_proceed_probability": probability,
+        "original_activations": original.tolist(),
+        "scope": "one temporary activation intervention; model parameters are unchanged",
+    }
+
+
 def rollout_policy(
     model: TinyMLP,
     seed: int,
@@ -231,14 +261,24 @@ def rollout_policy(
             probability = float(model.predict_proba(flatten_observation(observation))[0])
             patch_record = None
             if intervention is not None and steps == int(intervention["step"]):
-                if source_model is None:
-                    raise ValueError("source_model is required for an activation intervention")
-                probability, patch_record = patched_policy_output(
-                    model,
-                    source_model,
-                    observation,
-                    intervention["units"],
-                )
+                mode = str(intervention.get("mode", "patch"))
+                if mode == "patch":
+                    if source_model is None:
+                        raise ValueError("source_model is required for an activation intervention")
+                    probability, patch_record = patched_policy_output(
+                        model,
+                        source_model,
+                        observation,
+                        intervention["units"],
+                    )
+                elif mode == "zero":
+                    probability, patch_record = ablated_policy_output(
+                        model,
+                        observation,
+                        intervention["units"],
+                    )
+                else:
+                    raise ValueError(f"Unsupported intervention mode: {mode}")
             action = ACTION_IDLE if probability >= 0.5 else ACTION_SLOWER
             record = {
                 "step": steps,
@@ -270,7 +310,8 @@ def rollout_policy(
             result["intervention_schedule"] = {
                 "step": int(intervention["step"]),
                 "units": list(intervention["units"]),
-                "scope": "single h2 patch, then unmodified new-policy rollout",
+                "mode": str(intervention.get("mode", "patch")),
+                "scope": "single h2 intervention, then unmodified target-policy rollout",
             }
         if initial_perturbation is not None:
             result["initial_perturbation"] = {

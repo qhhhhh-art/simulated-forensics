@@ -6,4 +6,5 @@ __pycache__/
 .github-upload/
 artifacts-*-replay/
 artifacts-highway-explore*.npz
+artifacts-v07-explore*.json
 *.zip

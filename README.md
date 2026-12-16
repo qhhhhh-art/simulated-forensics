@@ -7,7 +7,7 @@
 Hackbridge × neXus AI Hackathon 2027  
 赛道：Interpretability & Safety（可解释与安全）  
 团队：模拟法医  
-项目状态：v0.5 稳健性验证已完成，单元 `1` 为当前候选机制；诊断工作台与演示视频待开发
+项目状态：v0.7 反向、消融与延迟分叉验证已完成；保留反向无动作改变等负结果，诊断工作台已完成
 
 ## 一句话介绍
 
@@ -59,7 +59,9 @@ AI 模型更新后，整体指标可能有所提升，但在部分旧模型原�
 10. 比较 1、2、4、8 单元干预，分别执行同规模随机对照，区分恢复效果与正常场景行为扰动；
 11. 在新增 50 个固定种子上检验行为回归，并冻结原单元组进行迁移干预；
 12. 对车辆初始纵向位置和速度施加小幅确定性扰动，保留目标消失与干预失败的负结果；
-13. 穷举全部 24 个单单元对照，并在新增案例与扰动中冻结单元 `1`，不重新选择有利单元。
+13. 穷举全部 24 个单单元对照，并在新增案例与扰动中冻结单元 `1`，不重新选择有利单元；
+14. 在原 6 个与新增 5 个案例上执行 V2→V1 反向替换和 V1 临时置零，均穷举 24 个单单元对照；
+15. 固定搜索种子 `300–399`，单独报告延迟行为分叉与延迟目标回归，找不到时保留空结果。
 
 highway-env 仍是简化仿真，启发式教师也不是安全真值。单步激活替换为局部机制假设提供干预证据，但不能证明相关单元是唯一原因或完整决策回路。
 
@@ -76,6 +78,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -m modelforensics.highway_diagnosis --artifacts artifacts-highway --output-dir artifacts-highway-diagnosis
 .venv/Scripts/python.exe -m modelforensics.robustness --artifacts artifacts-highway --output-dir artifacts-highway-robustness
 .venv/Scripts/python.exe -m modelforensics.unit1_validation --artifacts artifacts-highway --robustness-dir artifacts-highway-robustness --output-dir artifacts-highway-robustness
+.venv/Scripts/python.exe -m modelforensics.causal_followup --artifacts artifacts-highway --robustness-dir artifacts-highway-robustness --output-dir artifacts-highway-causal-followup
 ```
 
 macOS 或 Linux 将 Python 路径替换为 `.venv/bin/python`。
@@ -130,6 +133,14 @@ v0.5 稳健性实验生成在 `artifacts-highway-robustness/`：
 - `single_unit_summary.json`：24 个单单元穷举、单元 1 的扩展迁移和扰动结果汇总；
 - `single_unit_exhaustive.json`、`single_unit_extended.json`：原案例与新增案例的逐单元结果；
 - `single_unit_perturbations.json`：冻结单元 1 后的扰动复跑证据。
+
+v0.7 反向与延迟分叉实验生成在 `artifacts-highway-causal-followup/`：
+
+- `causal_followup_summary.json`：反向替换、置零消融、副作用及延迟搜索汇总；
+- `reverse_unit_interventions.json`：11 个案例的 V2→V1 全部 24 单元结果；
+- `old_unit_ablation.json`：旧模型全部 24 个单单元临时置零结果；
+- `intervention_side_effects.json`：正常场景中的反向和置零副作用；
+- `delayed_search.json`、`delayed_regression_cases.json`：固定 100 个新种子的紧凑结果与延迟目标干预证据。
 
 如果没有找到符合条件的案例，程序会如实报告，不会伪造案例。
 
@@ -220,6 +231,39 @@ v0.5 稳健性实验生成在 `artifacts-highway-robustness/`：
 
 这些结果使单元 `1` 成为比大单元组更简洁、更有针对性的候选机制，但证据仍限于当前 24 单元 `h2` 层、单步干预、小型行为克隆策略和简化仿真，不构成唯一因果回路或真实道路安全证明。19 项单元测试全部通过，9 个稳健性结果文件经独立复跑后逐项一致。
 
+## 2026-12-17 v0.7 反向、消融与延迟分叉验证
+
+在原 6 个和新增 5 个目标案例上冻结单元 `1`，并对全部 24 个单单元逐一执行反向替换或临时置零：
+
+- **V2→V1 反向替换**：单元 `1` 在 0/11 案例中改变旧模型动作或引入碰撞，其他 23 个单元也均未改变动作；但单元 `1` 朝新模型方向的概率修正幅度在 11/11 案例中仍排名第一。这表示概率方向具有一致性，但没有跨过行为决策阈值，正向恢复不能外推为反向行为效果。
+- **V1 临时置零**：单元 `1` 在 0/11 案例中改变旧模型动作或引入碰撞，其他单元也均未改变动作；因此没有建立单元 `1` 对旧模型安全行为的必要性。单次置零还可能产生偏离正常分布的内部状态，不能单独作为因果证明。
+- **正常场景副作用**：在 32 个新旧模型原本都安全完成的场景中，单元 `1` 的反向替换和置零均未产生即时动作改变、完整行为序列变化或新增碰撞；这与本次无动作翻转一致，不构成普遍安全保证。
+- **固定延迟搜索**：新增种子 `300–399` 的 100 个场景全部出现行为差异，其中 68 个在第 0 步以后出现差异；发现 5 个新目标回归 `314、316、344、365、375`，但延迟目标回归为 0，不能宣称已经验证延迟目标案例的机制干预。
+
+本轮结果进一步限定了结论：单元 `1` 是 V2 中具有正向恢复和迁移证据的局部候选机制，但其作用依赖目标网络的输出权重和内部上下文，尚未证明反向行为效应、旧模型必要性、唯一因果回路或延迟目标场景的适用性。全量 24 项测试通过，6 个 v0.7 结果文件经独立复跑后逐项一致。
+
+## 模鉴诊断工作台
+
+`workbench/` 提供无需后端的中文交互式工作台，直接读取由 v0.5 证据生成的本地数据：
+
+- 原 6 个选择集与新增 5 个迁移集案例切换；
+- 旧模型、新模型、冻结单元 `1` 干预后的三路同步轨迹回放；
+- 决策时间轴、动作序列和逐步前进概率曲线；
+- 每个案例全部 24 个单单元的恢复结果与概率修正排序；
+- 1、2、4、8 单元规模对照、扩展场景和扰动敏感性展示；
+- 案例 247 等负结果、证据边界、源文件 SHA-256 和单案例 JSON 导出。
+
+车辆画面依据保存的真实运动学观测绘制，是俯视示意图，不是 highway-env 原生渲染。选择集与迁移集在界面中明确区分。
+
+重新导出数据并启动本地预览：
+
+```bash
+.venv/Scripts/python.exe -m modelforensics.export_workbench --artifacts artifacts-highway --robustness-dir artifacts-highway-robustness --output workbench/data/workbench_data.js
+python -m http.server 8765 --bind 127.0.0.1 --directory workbench
+```
+
+然后打开 `http://127.0.0.1:8765`。也可以直接用浏览器打开 `workbench/index.html`，无需安装前端依赖。工作台新增 2 项数据与页面结构测试；加入 v0.7 的 3 项测试后，项目累计 24 项测试。
+
 ## 后续路线
 
 - [x] 确定赛道与问题定义
@@ -231,8 +275,11 @@ v0.5 稳健性实验生成在 `artifacts-highway-robustness/`：
 - [x] 在 highway-env 中接入定向干预、随机对照和副作用检查
 - [x] 检查相邻场景扰动、更多随机种子和不同干预规模，评估随机高恢复率与行为副作用
 - [x] 穷举全部单单元对照，并在新增案例与扰动中冻结验证单元 `1`
+- [x] 完成 V2→V1 反向干预、V1 置零消融和固定范围延迟分叉搜索，保留负结果
 - [ ] 改进机制假设，解释当前尚未恢复的 39 个合成案例
-- [ ] 封装诊断工作台并录制演示视频
+- [ ] 扩展网络结构、训练更新方式和环境配置，检验单元 `1` 结论是否跨模型成立
+- [x] 封装交互式诊断工作台，接入真实轨迹、机制证据和负结果
+- [ ] 录制演示视频并准备路演说明
 
 ## 项目边界
 
