@@ -30,7 +30,7 @@ function createServer(){
     for(let attempt=0;attempt<2;attempt++){
       if(res.destroyed)return;
       try{
-        const r=await fetch(route,{method:'POST',headers:{'Content-Type':'application/json'},body:payload,redirect:'error',signal:AbortSignal.timeout(8000)});
+        const r=await fetch(route,{method:'POST',headers:{'Content-Type':'application/json'},body:payload,redirect:'error',signal:AbortSignal.timeout(12000)});
         if(r.ok)return reply(200,JSON.stringify(await r.json()),'application/json');
         if(r.status<500)return reply(r.status);
       }catch{}

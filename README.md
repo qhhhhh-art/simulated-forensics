@@ -13,7 +13,13 @@ Hackbridge × neXus AI Hackathon 2027
 
 [下载单文件演示](https://github.com/qhhhhh-art/simulated-forensics/raw/refs/heads/main/road-safety/outputs/Mojian.html) · [中文操作指南与测试方法](road-safety/README.md) · [English walkthrough](road-safety/README.md#english-walkthrough)
 
-用浏览器打开下载的 HTML，进入「回归验收」查看 M2050 和 M2072。预设候选版本在 225 段历史轨迹上的误报从 14 次降至 9 次，同时新增两次漏报。点击案例可定位首次判断分歧，检验改变单项权重能否恢复预警。这里的漏报按近距代理标签计算。
+在 Windows 解压仓库后打开 `road-safety/Start-Mojian.cmd` 体验联网版。使用 Node.js 20 或更新版本也可以运行 `node road-safety/start.cjs`。单文件支持离线演示。
+
+1. **出行模拟**　比较香港不同路线和出发时间，拖动额外延误查看什么时候改走备选更快。行程结束后可回填实际耗时。
+2. **预警工作台**　回放 M2519，检查车辆轨迹与处置推演，记录报警是否及时。香港行程数据与美国历史逐车轨迹独立。
+3. **回归验收**　预设候选在 225 段历史轨迹上的误报从 14 次降至 9 次，新增两次漏报。还有 4 段近距样本两版都报警，但候选更晚。切换连续 3 帧确认，比较 M2519 与 M2390。这里的漏报按近距代理标签计算。
+
+![模鉴双向实验与同集检查](road-safety/timing.png)
 
 道路演示使用独立的可解释评分模型。下方 highway-env 章节的神经网络干预实验单独运行，两个实验的指标分别报告。
 

@@ -12,7 +12,7 @@ const {once}=require('node:events');
    const errors=[],codes=[];page.on('pageerror',e=>errors.push(e.message));
    page.on('response',r=>{if(r.url().endsWith('/api/route'))codes.push(r.status())});
    await page.goto('http://127.0.0.1:'+server.address().port+'/');
-   await page.waitForFunction(()=>document.querySelector('.jStatus')?.innerText.includes('联网查询'),null,{timeout:25000});
+   await page.waitForFunction(()=>document.querySelector('.jStatus')?.innerText.includes('联网查询'),null,{timeout:34000});
    await page.locator('#jPhoto img').waitFor({timeout:15000});
    console.log('Live route responses',codes,await page.locator('.jLead').innerText(),await page.locator('#jShot').innerText());
    assert.equal(codes.filter(n=>n===200).length,4);

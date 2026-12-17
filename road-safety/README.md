@@ -15,6 +15,16 @@ Windows 用户双击 **Start-Mojian.cmd**，保留启动窗口。浏览器会打
 5. 可在道路快拍中切换起点、终点及附近镜头。快拍按直线距离匹配，可能拍到附近的另一条道路。用图上的时间与文件更新时间判断时效。
 6. 点击“记录选择与反馈”，可填写实际总耗时与现场情况。到 **案例库** 核对行程反馈。它与预警模型的训练集和验收集分开，复核也不会把行程估算转换成车辆冲突标签。使用同一浏览器和同一入口查看记录，本机版、直接打开文件和不同设备各自存储。
 
+## 体验新功能
+
+1. 在出行页拖动“假设额外延误”。橙色区间仅加在选定方案上，取其他方案里总用时最短的一项作比较。默认 10 分钟为可调整的演示假设，范围为 0 至 45 分钟。相同道路也可能一起变慢，手动模拟不改变原始预测、自动排序或实际偏差统计。折返不参与排序。
+2. 保存行程后可从案例库补记到达，补记后须重新核对。起终点名称、路线代码、名称、类型和出发档相同且已核对的有效联网记录累计 5 次时，显示历史实际总用时相对原预测的最小和最大偏差。相同查询时刻只计一次。5 次是原型展示门槛，样本量有限，覆盖范围不代表到达概率。
+3. 值班页点“对照原因”进入相应案例。反馈中可记录时机是否过早或过晚。时机单独保存，不改变已有风险标签。案例库可筛选“过晚”。
+4. 在回归验收中切换单帧和连续 3 帧两种规则，后者在第三个连续达标帧确认。计时窗口从片段第 1 秒至第 5 秒，每 0.1 秒采样。晚报指参考标签为阳性且两版都报警时，候选首次报警更晚。用 M2519 交换基础分，观察双向首报时间，再切到 M2390 比较短暂信号。选 M2050 交换低速状态权重，确认单帧恢复而连续 3 帧仍未恢复。参数交换只在临时副本运行。发布审核仍由独立人工验收集及两人签署决定，晚报用于人工复查。
+5. 导出回归报告并单独保留显示的 SHA-256。使用“核验报告”可检查内容，若本机模型、引擎和案例一致，还会重新计算两种规则和全部七个参数的双向实验。报告不包含原始轨迹，复算依赖原输入与审核状态。校验值不能证明签署人身份，也不能排除文件与所附摘要同时被替换。相同模型自检和已知延迟、漏报测试只检查演示代码的部分行为。
+
+本项目参考了 [Modeldiffr 的双向验证](https://github.com/amareshhebbar/modeldiffr/blob/d90bf1b4ad00315dddc8402449796ac2c08fdb7b/src/modeldiffr/interp/causal.py) 和 [对照实验](https://github.com/amareshhebbar/modeldiffr/blob/d90bf1b4ad00315dddc8402449796ac2c08fdb7b/examples/controls.yaml) 的设计。应用直接对道路评分模型逐项换权重，不依赖该工具运行。
+
 ## 数据与局限
 
 - 行程数据来自香港特别行政区政府运输署[交通数据分析系统接口说明](https://tdas-api.hkemobility.gov.hk/tdas/specification/TD_TDAS_API_Specifications.pdf)。查询时提交起终点及可选折返点坐标。现在同时查最短时间和最短距离，之后两个时段查最短时间。若服务返回过海隧道备选，也一并比较。时间相同的路线仍可能有不同里程或接驳道路。
@@ -35,6 +45,8 @@ Start with **出行模拟**. Compare driving time with total time to arrival for
 The demo uses a scoring model and a clearance threshold of 4 metres as a proxy for risk. Hong Kong route estimates, road cameras and speed readings are independent of the historical vehicle pairs. All per-vehicle alerts use historical or imported tracks. This research prototype has no connection to road controls.
 
 ![Mojian alert workbench showing two vehicles on US-101](workbench.png)
+
+In the journey view, adjust the extra delay slider to test when another option arrives sooner. The assumed delay only affects the chosen option. In the alert workbench, open **对照原因** on M2519. Swapping just the intercept moves the first alert by one second in both directions. On M2390 the gap drops from 1.8 seconds to 0.1 seconds when three consecutive frames are required. **导出报告** saves the comparison. Keep its SHA-256 separately and use **核验报告** to verify the report and recompute it against the same local inputs.
 
 ## 快速体验
 
@@ -81,6 +93,8 @@ The demo uses a scoring model and a clearance threshold of 4 metres as a proxy f
 node work/make.cjs
 node work/check-model.cjs
 ~~~
+
+使用 Playwright 与 Edge 运行 `node work/check-audit.cjs` 检查报警时间、双向实验、报告复算与改动识别、反馈和窄屏。计时与自检位于 work/timing.js，对照页面位于 work/lab.js 与 work/lab.css，校验和复算位于 work/audit.js。
 
 生成的文件位于 outputs/Mojian.html。work/index.part 是页面主体和样式，engine.js 负责预测、训练与对照，ui.js 包含交互、反馈存储、审核及路况请求。data.json 保存 225 段筛选轨迹，hk.json 保存道路表与快照。要从原压缩包再提取，放置上述压缩包为 work/data.zip，安装 Python、pandas 和 numpy，运行 python -X utf8 work/prepare.py，再重新构建。单段 JSON 字段的示例从工作台“导入轨迹”下载，内置重复轨迹将被拦截。
 

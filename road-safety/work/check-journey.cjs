@@ -28,6 +28,11 @@ const url=require('node:url').pathToFileURL(require('node:path').resolve(__dirna
   assert.equal(requests.at(-1).departIn,15);await click('记录选择与反馈');await p.locator('[name=elapsed]').fill('39');await click('保存到案例库');await click('复核行程');
   await p.locator('[name=person]').fill('测试');await p.locator('[name=note]').fill('行程核对');await click('保存人工核对');
   await p.reload();await ready();assert(await p.evaluate(()=>db.tripReports.length===1&&db.tripReports[0].review.note==='行程核对'&&testSet().length===0&&trainSet().length===0));
+  await click('记录选择与反馈');await click('保存到案例库');await click('复核行程');
+  await p.locator('[name=actual]').fill('23');await click('补记到达');assert(await p.evaluate(()=>db.tripReports[0].elapsed==='23'&&!db.tripReports[0].review));
+  await p.keyboard.press('Escape');
+  await p.evaluate(()=>{const t=db.tripReports[0];db.tripReports=Array.from({length:5},(_,i)=>({...t,review:{},elapsed:String(20+i),queryTime:String(i)}));go(5)});
+  await ready();assert.match(await p.locator('.jHistory').innerText(),/5 次复核行程/);
   partial=true;await click('刷新路线');await ready();assert.match(await p.locator('#jMain').innerText(),/暂缺晚 30/);
   online=false;await click('刷新路线');await click('上次结果');assert.equal(await p.locator('.jStatus .badge.g').count(),0);
   await p.reload();await click('示例快照');await p.locator('.jPlace').first().click();await p.locator('#addressKey').fill('测试');await click('搜索');await p.locator('.jHit').click();await click('查询失败');assert.equal(await p.locator('.jOption').count(),0);
