@@ -1,6 +1,11 @@
-const fs = require('node:fs');
-const read = file => fs.readFileSync('work/' + file, 'utf8');
-const hk = read('hk.json').replaceAll('<', '\u003c');
-const data = 'const raw=' + read('data.json') + ',hk=' + hk + ';';
-const html = read('index.part') + '\n' + read('engine.js') + '\n\n' + data + '\n' + read('ui.js') + '\n\n</script></body></html>';
-fs.writeFileSync('outputs/Mojian.html', html);
+const fs=require('node:fs');
+const path = require('node:path');
+const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
+const inline = file => JSON.stringify(JSON.parse(read(file))).replaceAll('<',String.fromCharCode(92)+'u003c');
+const data = 'const raw=' + inline('data.json') + ',hk=' + inline('hk.json') +
+  ',cameras=' + inline('cameras.json') + ',routeSample=' + inline('route-sample.json') + ';';
+const html = [read('index.part').replace('</style>',read('journey.css')+'\n</style>'),
+  read('engine.js'),data,read('ui.js'),read('journey.js'),'render();</script></body></html>'].join('\n');
+const output=path.resolve(__dirname,'../outputs');
+fs.mkdirSync(output,{recursive:true});
+fs.writeFileSync(path.join(output,'Mojian.html'),html);
