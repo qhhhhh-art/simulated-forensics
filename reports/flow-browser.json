@@ -1,0 +1,177 @@
+{
+  "report": [
+    {
+      "width": 1440,
+      "startMs": 12146,
+      "start": {
+        "mode": 0,
+        "tick": 354,
+        "vehicles": 592,
+        "hero": {
+          "x": 1085.1831663134094,
+          "n": 1959.5284088919077,
+          "y": 0.24,
+          "az": 2.9912212255826827,
+          "lanes": 2
+        },
+        "mean": 27.385787037037037,
+        "percent": 55,
+        "policy": 1,
+        "cross": null,
+        "peak": 2209,
+        "stats": {
+          "triangles": 23568,
+          "calls": 6,
+          "selected": null,
+          "active": null,
+          "moving": false,
+          "pending": 0,
+          "frames": 4
+        }
+      },
+      "cross": 29,
+      "fps": 52,
+      "end": {
+        "mode": 0,
+        "tick": 355.0137600000018,
+        "vehicles": 589,
+        "hero": {
+          "x": -2457.4549481833947,
+          "n": 446.88014884472756,
+          "y": 15.24,
+          "az": -1.5233320024697248,
+          "lanes": 2
+        },
+        "mean": 23.135046296296295,
+        "percent": 40,
+        "policy": 1,
+        "cross": null,
+        "peak": 2010,
+        "stats": {
+          "triangles": 23532,
+          "calls": 6,
+          "selected": null,
+          "active": null,
+          "moving": false,
+          "pending": 0,
+          "frames": 210
+        }
+      }
+    },
+    {
+      "width": 390,
+      "startMs": 6705,
+      "start": {
+        "mode": 0,
+        "tick": 354,
+        "vehicles": 460,
+        "hero": {
+          "x": 1085.1831663134094,
+          "n": 1959.5284088919077,
+          "y": 0.24,
+          "az": 2.9912212255826827,
+          "lanes": 2
+        },
+        "mean": 27.385787037037037,
+        "percent": 55,
+        "policy": 1,
+        "cross": null,
+        "peak": 2209,
+        "stats": {
+          "triangles": 21984,
+          "calls": 6,
+          "selected": null,
+          "active": null,
+          "moving": false,
+          "pending": 0,
+          "frames": 4
+        }
+      },
+      "cross": 29,
+      "fps": 58,
+      "end": {
+        "mode": 0,
+        "tick": 355.81344000000263,
+        "vehicles": 451,
+        "hero": {
+          "x": -2413.626991481874,
+          "n": 447.2992508807213,
+          "y": 15.24,
+          "az": -1.6032848913329119,
+          "lanes": 2
+        },
+        "mean": 23.135046296296295,
+        "percent": 40,
+        "policy": 1,
+        "cross": null,
+        "peak": 2010,
+        "stats": {
+          "triangles": 21876,
+          "calls": 6,
+          "selected": null,
+          "active": null,
+          "moving": false,
+          "pending": 0,
+          "frames": 259
+        }
+      }
+    },
+    {
+      "width": 1366,
+      "startMs": 5729,
+      "start": {
+        "mode": 0,
+        "tick": 354,
+        "vehicles": 559,
+        "hero": {
+          "x": 1085.1831663134094,
+          "n": 1959.5284088919077,
+          "y": 0.24,
+          "az": 2.9912212255826827,
+          "lanes": 2
+        },
+        "mean": 27.385787037037037,
+        "percent": 55,
+        "policy": 1,
+        "cross": null,
+        "peak": 2209,
+        "stats": {
+          "triangles": 23172,
+          "calls": 6,
+          "selected": null,
+          "active": null,
+          "moving": false,
+          "pending": 0,
+          "frames": 4
+        }
+      },
+      "inside": {
+        "mode": 1,
+        "tick": 422,
+        "vehicles": 62,
+        "hero": {
+          "x": 1228.54320491753,
+          "n": 793.3168779394115,
+          "y": -27.76,
+          "az": -2.988372657575255,
+          "lanes": 2
+        },
+        "mean": 27.385787037037037,
+        "percent": 55,
+        "policy": 1,
+        "cross": null,
+        "peak": 2209,
+        "stats": {
+          "triangles": 17962,
+          "calls": 7,
+          "selected": null,
+          "active": null,
+          "moving": false,
+          "pending": 0,
+          "frames": 224
+        }
+      }
+    }
+  ],
+  "problems": []
+}

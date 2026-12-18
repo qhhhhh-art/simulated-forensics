@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.glb binary
+*.bin binary
+*.blend binary
+*.png binary
+/index.html binary linguist-generated=true
+viewer/generated/** linguist-generated=true
+reports/*.json linguist-generated=true

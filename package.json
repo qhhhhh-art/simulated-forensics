@@ -1,0 +1,16 @@
+{
+  "name": "above-one-city",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node viewer/build.cjs",
+    "test": "node viewer/flow/verify.cjs",
+    "test:browser": "node viewer/flow/browser.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "lucide": "1.8.0",
+    "playwright": "1.62.1",
+    "three": "0.180.0"
+  }
+}

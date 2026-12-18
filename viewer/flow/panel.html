@@ -1,0 +1,28 @@
+<div id="flowUI">
+<div id="clock" class="glass"><span class="live-dot"></span><span id="stampDate">2026 年 12 月 17 日</span><input type="time" id="history" step="60" value="09:23" aria-label="选择香港时间"/><span>历史推演</span></div>
+<nav id="modes" class="glass" aria-label="观察方式">
+<button data-mode="0">@icon(Map) 全景</button><button data-mode="1">@icon(Car) 跟车</button><button data-mode="2" title="再次点击轮换红隧、西隧、东隧">@icon(Scan) 透视</button><button data-mode="3">@icon(Activity) 热力</button>
+</nav>
+<div id="markers"></div>
+<div class="glass" id="dock">
+ <div id="timeline"><button id="play" aria-label="暂停">@icon(Pause)</button><button id="restart" title="重新播放" aria-label="重新播放">@icon(RotateCcw)</button><output id="elapsed">+00:00</output><input type="range" id="scrub" min="0" max="1200" step="0.1" value="354" aria-label="推演进度"><span id="until"></span><button id="tempo">8×</button><button id="expand" title="折叠控制台" aria-label="折叠控制台">@icon(ChevronDown)</button></div>
+ <div id="console">
+  <div id="lab"><div class="strategy" role="group" aria-label="选路策略"><button data-policy="0">各自选路</button><button data-policy="1">统一建议</button><button data-policy="2">分散引导</button></div>
+  <label id="rateBox">采纳率<input id="adoption" type="range" min="0" max="100" value="55"><output id="percent">55%</output></label></div>
+  <div id="numbers"><button id="mine" title="切换跟车视角"><small>我的车 · <span id="via">…</span></small><span><b id="personal">—</b> 分</span></button><div><small>全体平均</small><span><b id="average">—</b> 分</span></div><button id="queue" title="定位最长队列"><small id="peakRoad">最长排队</small><span><b id="peak">—</b> m</span></button></div>
+  <button id="openLab" aria-label="实验结果">@icon(ChartNoAxesCombined)<span>实验结果</span>@icon(ChevronRight)</button>
+ </div>
+ <div id="reading"><span id="readout">正在计算三条路线…</span><button id="params" aria-label="模拟条件">@icon(SlidersHorizontal) 模拟条件</button></div>
+</div>
+<aside id="resultsPanel" class="panel glass" hidden><div class="row"><h2>过海实验</h2><button id="closeLab" aria-label="关闭实验结果">@icon(X)</button></div>
+<p class="note" id="sceneName"></p>
+<div id="conditions"><label>我走哪条路<select id="myRoute"><option value="-1">随策略</option><option value="0">红隧</option><option value="1">西隧</option><option value="2">东隧</option></select></label><label>每分钟出发<select id="demand"><option>30</option><option>60</option><option selected>90</option><option>120</option></select></label><label>容量降低 40%<select id="restriction"><option value="-1">无限制</option><option value="0">红隧</option><option value="1">西隧</option><option value="2">东隧</option></select></label></div>
+<div id="comparison"></div><div class="row"><h3 id="graphTitle">统一建议 · 人均行程</h3><small>分钟</small></div>
+<svg id="graph" viewBox="0 0 320 105" role="img" aria-label="不同采纳率下的全体平均行程时间"></svg>
+<p id="threshold"></p><div id="pathDetails"></div><p id="cause"></p>
+<details><summary>数据、假设与局限</summary><div id="evidence"></div>
+<p>运输署 K03 公布的是到各隧道出口的估计时间。沙盘起点是窝打老道南行的近似位置。接往湾仔港湾道的时间按路程及假设速度推算。检测器取所选时刻之前 5 分钟的有效车道记录，按流量加权车速，按样本平均占用率。缺失时使用分段均速。</p>
+<p>模拟分批出发 60 分钟，按 5 秒步长推进至清空。共同起点、西隧与东隧的共用引道、红隧与东隧的港岛汇合段分别共用通行和存储上限。排队可以向上游传播，未模拟全城信号灯和逐车换道。排队量取入口上游连续受阻区段。网络延误相对无新增排队的同路线时间。</p>
+<p>需求、偏好、采纳、容量和路段存储量为假设。基线按预计时间与个体偏好选路，统一建议固定推荐起始总时间最短的路线，分散引导按预计时间和近三分钟负载分配。车辆按先后顺序通过路段。画面按比例抽样，车种、车道位置及隧道深度供示意。结果仅供实验。</p></details>
+<button id="saveData">@icon(Download) 导出此次实验记录</button></aside>
+</div>
